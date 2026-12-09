@@ -19,7 +19,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/heap/heap-swift-core-sdk.git", from: "0.10.0"),
-        .package(url: "https://github.com/ContentSquare/ios-ui-core-sdk.git", .upToNextMinor(from: "0.2.1")),
+        .package(url: "https://github.com/ContentSquare/ios-ui-core-sdk.git", .upToNextMinor(from: "0.3.1")),
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "HeapIOSAutocapture",
-            url: "https://github.com/heap/heap-ios-autocapture-sdk/releases/download/0.11.1/package.zip",
-            checksum: "d791c9df3cee1bb00a7dfbdb690c1fc5d3a49206c15079cae746cb6df41a937d"
+            url: "https://github.com/heap/heap-ios-autocapture-sdk/releases/download/0.12.0-rc.1/package.zip",
+            checksum: "d0d2da4488f65cb2cf64c854f2e8f1ec48546ce363f7dd06d827745fb44d73e4"
     )
     ],
     swiftLanguageVersions: [.v5]

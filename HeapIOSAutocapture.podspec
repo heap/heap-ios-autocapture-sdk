@@ -5,7 +5,7 @@ Pod::Spec.new do |s|
   s.homepage = 'https://docs.contentsquare.com/ios'
   s.author = { 'Contentsquare' => 'contact@contentsquare.com' }
   
-  s.source = { :http => "https://github.com/heap/heap-ios-autocapture-sdk/releases/download/#{s.version}/package.zip", :type => 'zip' }
+  s.source = { :http => "https://github.com/heap/heap-ios-autocapture-sdk/releases/download/#{s.version}/package.zip", :type => 'zip', :sha256 => '6064657f9c6c7fc3839007b20f2c7a982d9623b17dacc1a0eb9adf2b12960caa' }
 
   s.license = { :type => 'COMMERCIAL', :text => <<-LICENSE
   The Content Square iOS SDK License 1.0
